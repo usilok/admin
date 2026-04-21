@@ -1,22 +1,3 @@
-
-(function(){
-    // XOR-ключ (0x5A = 90)
-    const KEY = 90;
-    
-
-    const encToken = "w8/Jy8fLz8nLx8nLx8nLx8nLx8nLx8nLx8nLx8nLx8nLx8nLx8nLx8nLx8nLx8nLx8nLx8nLx8nLw8nLx8nLx8nLx8nLx8nLx8nLw8nLx8nLx8nLx8nLw8nLx8nLw8nLx8nLx8nLw8nLx8nLw8nLx8nLw==";
-
-    const encChat = "w8/Jy8fLz8nLx8nLw8nLx8nLw8nLx8nLw8nLw==";
-    
-    function decrypt(encoded, key) {
-        const binary = atob(encoded);
-        let result = '';
-        for (let i = 0; i < binary.length; i++) {
-            result += String.fromCharCode(binary.charCodeAt(i) ^ key);
-        }
-        return result;
-    }
-    
-    window.BOT_TOKEN = decrypt(encToken, KEY);
-    window.CHAT_ID = decrypt(encChat, KEY);
-})();
+// config.js
+const BOT_TOKEN = '8772852255:AAHSTIsw1bAqPd15iLwVFaHmmJ49c1ZEoq8';
+const CHAT_ID = '7908172150';
